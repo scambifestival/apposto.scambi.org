@@ -80,7 +80,9 @@ body {
 
 main {
 	width: min(50rem, 96vw);
-	margin: 0 auto;
+	margin: 0 auto var(--size-5);
+	padding-bottom: var(--size-5);
+	border-bottom: 2px solid var(--color);
 }
 
 h1 {
@@ -107,6 +109,16 @@ p {
 
 a {
 	color: var(--primary);
+}
+
+footer {
+	& > div {
+		width: min(50rem, 96vw);
+		margin: 0 auto;
+		p {
+			font-size: var(--size--1);
+		}
+	}
 }
 
 .flex {
